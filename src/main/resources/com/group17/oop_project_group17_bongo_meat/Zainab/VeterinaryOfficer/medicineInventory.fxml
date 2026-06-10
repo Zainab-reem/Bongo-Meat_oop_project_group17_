@@ -47,13 +47,13 @@
             <Label layoutX="41.0" layoutY="291.0" text="Batch number :" />
             <Label layoutX="37.0" layoutY="259.0" text="Medicine name :" />
             <TextField fx:id="medicineNameTextField" layoutX="143.0" layoutY="255.0" prefHeight="26.0" prefWidth="158.0" />
-            <Button alignment="CENTER" layoutX="279.0" layoutY="445.0" mnemonicParsing="false" onAction="#validateEntryButtonOnAction" prefHeight="26.0" prefWidth="116.0" style="-fx-background-color: #dc942f;" text="Validate Entry">
+            <Button alignment="CENTER" layoutX="280.0" layoutY="432.0" mnemonicParsing="false" onAction="#validateEntryButtonOnAction" prefHeight="26.0" prefWidth="116.0" style="-fx-background-color: #dc942f;" text="Validate Entry">
                <font>
                   <Font name="System Bold" size="12.0" />
                </font>
             </Button>
             <Line endX="-99.99996948242188" endY="194.79998779296875" layoutX="437.0" layoutY="250.0" startX="-99.99996948242188" startY="-18.800003051757812" stroke="#dc942f" />
-            <Label fx:id="validationSuccessMessageLabel" layoutX="269.0" layoutY="477.0" text="*Success/Error messages*">
+            <Label fx:id="validationSuccessMessageLabel" layoutX="280.0" layoutY="465.0" text="*Success/Error messages*">
                <font>
                   <Font size="10.0" />
                </font></Label>

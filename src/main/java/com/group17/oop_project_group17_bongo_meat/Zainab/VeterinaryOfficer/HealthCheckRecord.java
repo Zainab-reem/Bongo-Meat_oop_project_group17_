@@ -1,10 +1,13 @@
 package com.group17.oop_project_group17_bongo_meat.Zainab.VeterinaryOfficer;
 
 import javafx.beans.property.*;
+
+import java.io.Serial;
 import java.io.Serializable;
 
 public class HealthCheckRecord implements Serializable {
 
+    @Serial
     private static final long serialVersionUID = 1L;
 
     // ---- core fields (these are actually serialized) ----
@@ -13,8 +16,8 @@ public class HealthCheckRecord implements Serializable {
     private String lastCheckDate;
     private String status;
 
-    private String temperature;
-    private String symptoms;
+    private final String temperature;
+    private final String symptoms;
     private String behavior;
     private String hydrationLevel;
     private String injuryNotes;

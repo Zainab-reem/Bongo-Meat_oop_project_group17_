@@ -98,12 +98,7 @@ public class MedicineInventoryController {
 
         // Filter options
         if (filterComboBox != null) {
-            filterComboBox.getItems().setAll(
-                    "Low Stock",
-                    "Quantity (Ascending)",
-                    "Expiry (Soonest First)",
-                    "All"
-            );
+            filterComboBox.getItems().setAll("Low Stock", "Quantity (Ascending)", "Expiry (Soonest First)", "All");
         }
 
         selectedMeatBatchMessageLabel.setText("Observing the Medicine List");
@@ -294,7 +289,7 @@ public class MedicineInventoryController {
                 "Usage recorded on " + dateUsed + ". Remaining quantity: " + target.getQuantity() + ".");
     }
 
-    @FXML
+    @Deprecated
     public void filterComboBoxOnAction(ActionEvent actionEvent) {
         // real filtering happens on Apply Filter
     }
@@ -441,6 +436,12 @@ public class MedicineInventoryController {
         } else if (expDate.isBefore(LocalDate.now())) {
             errors.append("Expiry date cannot be in the past.\n");
         }
+        else if (expDate.isAfter(LocalDate.now().plusMonths(6))) {
+            errors.append("Expiry date cannot be more than 6 months from today.\n");
+        }
+
+
+
 
         if (dosageTextField.getText().trim().isEmpty()) {
             errors.append("Dosage information cannot be empty.\n");
